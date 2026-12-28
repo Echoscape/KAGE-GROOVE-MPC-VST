@@ -4,8 +4,21 @@ Kage Groove for the Akai MPC standalone (MPC OS), by ECHOSCAPE.
 
 ## Downloads
 
+Version 1.1.0 (latest):
+
+- [`Kage-Groove-1.1.0-MPC-Gen1-arm32.zip`](releases/Kage-Groove-1.1.0-MPC-Gen1-arm32.zip) — 2.3M
+- [`Kage-Groove-1.1.0-MPC-Gen2-arm64.zip`](releases/Kage-Groove-1.1.0-MPC-Gen2-arm64.zip) — 2.3M
+
+Version 1.0.0:
+
 - [`Kage-Groove-1.0.0-MPC-Gen1-arm32.zip`](releases/Kage-Groove-1.0.0-MPC-Gen1-arm32.zip) — 2.3M
 - [`Kage-Groove-1.0.0-MPC-Gen2-arm64.zip`](releases/Kage-Groove-1.0.0-MPC-Gen2-arm64.zip) — 2.4M
+
+## New in 1.1.0
+
+- Melodic loops hold their pitch at any tempo (Keep Pitch), so they stay in tune with the bass.
+- The bass can follow the key of the loop (Bass Key).
+- New controls on MAIN: Bass Key and Keep Pitch. Bass Cutoff and Filter Amount are on their own pages.
 
 ## Which zip?
 
